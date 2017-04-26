@@ -23,4 +23,5 @@ JavaScript文件源代码可以采用混淆压缩的方式，CSS文件源代码�
 这样就不会阻塞页面渲染，让页面出现长时间的空白。
 
 二、服务器端优化
+
 http://blog.csdn.net/column/details/webxingneng.html
